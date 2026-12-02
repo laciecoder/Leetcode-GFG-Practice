@@ -27,6 +27,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using Le
 | [0940-distinct-subsequences-ii](https://github.com/laciecoder/Leetcode-GFG-Practice/tree/main/0940-distinct-subsequences-ii/) | Hard |
 | [1071-greatest-common-divisor-of-strings](https://github.com/laciecoder/Leetcode-GFG-Practice/tree/main/1071-greatest-common-divisor-of-strings/) | Easy |
 | [1189-maximum-number-of-balloons](https://github.com/laciecoder/Leetcode-GFG-Practice/tree/main/1189-maximum-number-of-balloons/) | Easy |
+| [1202-smallest-string-with-swaps](https://github.com/laciecoder/Leetcode-GFG-Practice/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/laciecoder/Leetcode-GFG-Practice/tree/main/1358-number-of-substrings-containing-all-three-characters/) | Medium |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/laciecoder/Leetcode-GFG-Practice/tree/main/1614-maximum-nesting-depth-of-the-parentheses/) | Easy |
 | [1768-merge-strings-alternately](https://github.com/laciecoder/Leetcode-GFG-Practice/tree/main/1768-merge-strings-alternately/) | Easy |
@@ -92,6 +93,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using Le
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/laciecoder/Leetcode-GFG-Practice/tree/main/0462-minimum-moves-to-equal-array-elements-ii/) | Medium |
 | [0486-predict-the-winner](https://github.com/laciecoder/Leetcode-GFG-Practice/tree/main/0486-predict-the-winner/) | Medium |
 | [0877-stone-game](https://github.com/laciecoder/Leetcode-GFG-Practice/tree/main/0877-stone-game/) | Medium |
+| [1202-smallest-string-with-swaps](https://github.com/laciecoder/Leetcode-GFG-Practice/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1288-remove-covered-intervals](https://github.com/laciecoder/Leetcode-GFG-Practice/tree/main/1288-remove-covered-intervals/) | Medium |
 | [1306-jump-game-iii](https://github.com/laciecoder/Leetcode-GFG-Practice/tree/main/1306-jump-game-iii/) | Medium |
 | [1340-jump-game-v](https://github.com/laciecoder/Leetcode-GFG-Practice/tree/main/1340-jump-game-v/) | Hard |
@@ -168,6 +170,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using Le
 | [0001-two-sum](https://github.com/laciecoder/Leetcode-GFG-Practice/tree/main/0001-two-sum/) | Easy |
 | [0003-longest-substring-without-repeating-characters](https://github.com/laciecoder/Leetcode-GFG-Practice/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
 | [1189-maximum-number-of-balloons](https://github.com/laciecoder/Leetcode-GFG-Practice/tree/main/1189-maximum-number-of-balloons/) | Easy |
+| [1202-smallest-string-with-swaps](https://github.com/laciecoder/Leetcode-GFG-Practice/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1345-jump-game-iv](https://github.com/laciecoder/Leetcode-GFG-Practice/tree/main/1345-jump-game-iv/) | Hard |
 | [1357-apply-discount-every-n-orders](https://github.com/laciecoder/Leetcode-GFG-Practice/tree/main/1357-apply-discount-every-n-orders/) | Medium |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/laciecoder/Leetcode-GFG-Practice/tree/main/1358-number-of-substrings-containing-all-three-characters/) | Medium |
@@ -208,6 +211,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using Le
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/laciecoder/Leetcode-GFG-Practice/tree/main/0462-minimum-moves-to-equal-array-elements-ii/) | Medium |
+| [1202-smallest-string-with-swaps](https://github.com/laciecoder/Leetcode-GFG-Practice/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1288-remove-covered-intervals](https://github.com/laciecoder/Leetcode-GFG-Practice/tree/main/1288-remove-covered-intervals/) | Medium |
 | [1340-jump-game-v](https://github.com/laciecoder/Leetcode-GFG-Practice/tree/main/1340-jump-game-v/) | Hard |
 | [1833-maximum-ice-cream-bars](https://github.com/laciecoder/Leetcode-GFG-Practice/tree/main/1833-maximum-ice-cream-bars/) | Medium |
@@ -239,6 +243,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using Le
 ## Depth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/laciecoder/Leetcode-GFG-Practice/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1306-jump-game-iii](https://github.com/laciecoder/Leetcode-GFG-Practice/tree/main/1306-jump-game-iii/) | Medium |
 | [3310-remove-methods-from-project](https://github.com/laciecoder/Leetcode-GFG-Practice/tree/main/3310-remove-methods-from-project/) | Medium |
 | [3558-number-of-ways-to-assign-edge-weights-i](https://github.com/laciecoder/Leetcode-GFG-Practice/tree/main/3558-number-of-ways-to-assign-edge-weights-i/) | Medium |
@@ -246,6 +251,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using Le
 ## Breadth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/laciecoder/Leetcode-GFG-Practice/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1306-jump-game-iii](https://github.com/laciecoder/Leetcode-GFG-Practice/tree/main/1306-jump-game-iii/) | Medium |
 | [1345-jump-game-iv](https://github.com/laciecoder/Leetcode-GFG-Practice/tree/main/1345-jump-game-iv/) | Hard |
 | [2812-find-the-safest-path-in-a-grid](https://github.com/laciecoder/Leetcode-GFG-Practice/tree/main/2812-find-the-safest-path-in-a-grid/) | Medium |
@@ -388,6 +394,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using Le
 ## Union-Find
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/laciecoder/Leetcode-GFG-Practice/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [2812-find-the-safest-path-in-a-grid](https://github.com/laciecoder/Leetcode-GFG-Practice/tree/main/2812-find-the-safest-path-in-a-grid/) | Medium |
 | [2948-make-lexicographically-smallest-array-by-swapping-elements](https://github.com/laciecoder/Leetcode-GFG-Practice/tree/main/2948-make-lexicographically-smallest-array-by-swapping-elements/) | Medium |
 | [3532-path-existence-queries-in-a-graph-i](https://github.com/laciecoder/Leetcode-GFG-Practice/tree/main/3532-path-existence-queries-in-a-graph-i/) | Medium |
