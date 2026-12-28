@@ -152,6 +152,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using Le
 | [3903-smallest-stable-index-i](https://github.com/laciecoder/Leetcode-GFG-Practice/tree/main/3903-smallest-stable-index-i/) | Easy |
 | [3904-smallest-stable-index-ii](https://github.com/laciecoder/Leetcode-GFG-Practice/tree/main/3904-smallest-stable-index-ii/) | Medium |
 | [3934-smallest-unique-subarray](https://github.com/laciecoder/Leetcode-GFG-Practice/tree/main/3934-smallest-unique-subarray/) | Hard |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/laciecoder/Leetcode-GFG-Practice/tree/main/3964-minimum-lights-to-illuminate-a-road/) | Medium |
 ## Matrix
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -317,6 +318,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using Le
 | [3739-count-subarrays-with-majority-element-ii](https://github.com/laciecoder/Leetcode-GFG-Practice/tree/main/3739-count-subarrays-with-majority-element-ii/) | Hard |
 | [3903-smallest-stable-index-i](https://github.com/laciecoder/Leetcode-GFG-Practice/tree/main/3903-smallest-stable-index-i/) | Easy |
 | [3904-smallest-stable-index-ii](https://github.com/laciecoder/Leetcode-GFG-Practice/tree/main/3904-smallest-stable-index-ii/) | Medium |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/laciecoder/Leetcode-GFG-Practice/tree/main/3964-minimum-lights-to-illuminate-a-road/) | Medium |
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
