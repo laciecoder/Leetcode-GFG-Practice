@@ -413,6 +413,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using Le
 ## Graph Theory
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1791-find-center-of-star-graph](https://github.com/laciecoder/Leetcode-GFG-Practice/tree/main/1791-find-center-of-star-graph/) | Easy |
 | [2097-valid-arrangement-of-pairs](https://github.com/laciecoder/Leetcode-GFG-Practice/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
 | [3286-find-a-safe-walk-through-a-grid](https://github.com/laciecoder/Leetcode-GFG-Practice/tree/main/3286-find-a-safe-walk-through-a-grid/) | Medium |
 | [3310-remove-methods-from-project](https://github.com/laciecoder/Leetcode-GFG-Practice/tree/main/3310-remove-methods-from-project/) | Medium |
