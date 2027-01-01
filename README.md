@@ -238,6 +238,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using Le
 | [0074-search-a-2d-matrix](https://github.com/laciecoder/Leetcode-GFG-Practice/tree/main/0074-search-a-2d-matrix/) | Medium |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/laciecoder/Leetcode-GFG-Practice/tree/main/0153-find-minimum-in-rotated-sorted-array/) | Medium |
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/laciecoder/Leetcode-GFG-Practice/tree/main/0154-find-minimum-in-rotated-sorted-array-ii/) | Hard |
+| [0278-first-bad-version](https://github.com/laciecoder/Leetcode-GFG-Practice/tree/main/0278-first-bad-version/) | Easy |
 | [0367-valid-perfect-square](https://github.com/laciecoder/Leetcode-GFG-Practice/tree/main/0367-valid-perfect-square/) | Easy |
 | [1201-ugly-number-iii](https://github.com/laciecoder/Leetcode-GFG-Practice/tree/main/1201-ugly-number-iii/) | Medium |
 | [2540-minimum-common-value](https://github.com/laciecoder/Leetcode-GFG-Practice/tree/main/2540-minimum-common-value/) | Easy |
@@ -512,4 +513,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using Le
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2097-valid-arrangement-of-pairs](https://github.com/laciecoder/Leetcode-GFG-Practice/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
+## Interactive
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0278-first-bad-version](https://github.com/laciecoder/Leetcode-GFG-Practice/tree/main/0278-first-bad-version/) | Easy |
 <!---LeetCode Topics End-->
